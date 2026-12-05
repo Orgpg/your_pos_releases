@@ -2,7 +2,8 @@
 
 **Windows** နှင့် **Android** (ဖုန်း/တက်ဘလက်) များတွင် အင်တာနက်မလိုဘဲ (Offline-First) အသုံးပြုနိုင်သော Point of Sale (POS) စနစ် ဖြစ်ပါသည်။
 
-**Read in English:** [English Overview](#english-overview)
+- **Website & License Portal:** [https://yourpos.waiphyoaung.dev/](https://yourpos.waiphyoaung.dev/)
+- **Read in English:** [English Overview](#english-overview)
 
 ## Downloads
 
@@ -60,7 +61,10 @@
 ### စတင်အသုံးပြုပုံ (Offline-First Activation)
 
 - Feature များအားလုံးကို ကန့်သတ်ချက်မရှိ အပြည့်အဝ အသုံးပြုနိုင်ပါသည်။
-- ပထမဆုံးအကြိမ် စတင်အသုံးပြုချိန်တွင်သာ License Code ဖြင့် Activate ပြုလုပ်ရန် လိုအပ်ပြီး၊ တစ်ကြိမ် Activate ဖြစ်ပြီးပါက Local Database တွင် သိမ်းဆည်းထားသည့်အတွက် **အင်တာနက်မလိုဘဲ (Offline)** ဆက်လက်အသုံးပြုနိုင်ပါသည်။
+- **အဆင့် (၁):** [https://yourpos.waiphyoaung.dev/](https://yourpos.waiphyoaung.dev/) တွင် အကောင့်ဖွင့်ပြီး **License Code** ရယူပါ။
+- **အဆင့် (၂):** အထက်ပါ **Downloads** မှ Windows (`.exe`) သို့မဟုတ် Android (`.apk`) App ကို ဒေါင်းလုဒ်ဆွဲ၍ ထည့်သွင်းပါ။
+- **အဆင့် (၃):** ပထမဆုံးအကြိမ် App ဖွင့်ချိန်တွင် License Code ဖြင့် Activate ပြုလုပ်ပါ (ဤအဆင့်တွင်သာ အင်တာနက်လိုအပ်ပါသည်)။ တစ်ကြိမ် Activate ဖြစ်ပြီးပါက Local Database တွင် သိမ်းဆည်းထားသည့်အတွက် **အင်တာနက်မလိုဘဲ (Offline)** ဆက်လက်အသုံးပြုနိုင်ပါသည်။
+- စက်အသစ်ပြောင်းလဲအသုံးပြုလိုပါက Website Dashboard မှတစ်ဆင့် Device Unlink ပြုလုပ်နိုင်ပါသည်။
 
 ---
 
@@ -113,7 +117,11 @@ Select your business type during initial setup (or change anytime in Settings) t
 
 ## Activation for the initial release
 
-All features are available without subscription tiers or capacity paywalls. One-time activation is separate from the local staff PIN login; activated installations start offline without an API request.
+All features are available without subscription tiers or capacity paywalls.
+
+1. **Create an account & get a License Code:** Sign up at [https://yourpos.waiphyoaung.dev/](https://yourpos.waiphyoaung.dev/).
+2. **Download & install:** Grab the Windows installer or Android APK from [Downloads](#downloads).
+3. **Activate once, run offline:** Enter your License Code on first launch (internet required once for verification). One-time activation is separate from the local staff PIN login; activated installations start offline without an API request. You can manage or unlink devices anytime from your dashboard at [https://yourpos.waiphyoaung.dev/](https://yourpos.waiphyoaung.dev/).
 
 ## Run & Build
 
