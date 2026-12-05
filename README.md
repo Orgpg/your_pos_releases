@@ -4,6 +4,14 @@
 
 **Read in English:** [English Overview](#english-overview)
 
+## Downloads
+
+| Platform | Package | Download |
+| --- | --- | --- |
+| **All Platforms** | Latest Releases Page | [View Latest Release](https://github.com/Orgpg/your_pos_releases/releases/latest) |
+| **Windows** | `YourPOS-Setup-Windows.exe` | [Download Windows Installer](https://github.com/Orgpg/your_pos_releases/releases/latest/download/YourPOS-Setup-Windows.exe) |
+| **Android** | `YourPOS-Android.apk` | [Download Android APK](https://github.com/Orgpg/your_pos_releases/releases/latest/download/YourPOS-Android.apk) |
+
 ---
 
 ## YourPOS - မြန်မာဘာသာ အသေးစိတ်
