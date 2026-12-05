@@ -22,27 +22,26 @@
   - အမျိုးအစားအလိုက် စစ်ထုတ်ခြင်း၊ ပစ္စည်းအမည် / SKU / Barcode ဖြင့် အမြန်ရှာဖွေခြင်း
   - Windows တွင် USB Barcode Scanner (`F2` + Enter) နှင့် Android တွင် Camera Barcode Scanner အသုံးပြုနိုင်ခြင်း
   - Discount၊ Tax တွက်ချက်မှု၊ ငွေသား (Cash) နှင့် Mobile Pay ဖြင့် ငွေရှင်းခြင်း
-  - **Split Payment (Pro):** ငွေသား + Mobile Pay ခွဲရှင်းနိုင်ခြင်း
-  - **Hold / Park Order (Pro):** အော်ဒါခဏသိမ်းထားပြီး နောက်မှ ပြန်ယူရှင်းနိုင်ခြင်း
-  - **Customer Credit (Pro):** ဖောက်သည်အကြွေး / တစ်စိတ်တစ်ပိုင်းပေးစနစ်ဖြင့် ရောင်းချနိုင်ခြင်း
+  - **Split Payment:** ငွေသား + Mobile Pay ခွဲရှင်းနိုင်ခြင်း
+  - **Hold / Park Order:** အော်ဒါခဏသိမ်းထားပြီး နောက်မှ ပြန်ယူရှင်းနိုင်ခြင်း
+  - **Customer Credit:** ဖောက်သည်အကြွေး / တစ်စိတ်တစ်ပိုင်းပေးစနစ်ဖြင့် ရောင်းချနိုင်ခြင်း
 - **ကုန်ပစ္စည်းနှင့် စတော့စီမံခန့်ခွဲမှု (Inventory)**
   - ကုန်ပစ္စည်းအသစ်ထည့်/ပြင်/ဖျက်ခြင်း၊ ဓာတ်ပုံထည့်ခြင်း၊ Low-stock သတိပေးချက် သတ်မှတ်ခြင်း
-  - **Excel (`.xlsx`) / CSV Import & Export:** Free တွင် 50 rows အထိ၊ Pro တွင် Unlimited ထည့်သွင်း/ထုတ်ယူနိုင်ခြင်း
-  - **Stock Audit Log (Pro):** စတော့အဝင်/အထွက်၊ ပျက်စီး/ပျောက်ဆုံးနှင့် စာရင်းညှိမှု မှတ်တမ်းအပြည့်အစုံ
-- **အဆိုင်းနှင့် ငွေစာရင်းကိုက် (Shifts - Pro)**
+  - **Excel (`.xlsx`) / CSV Import & Export:** ကုန်ပစ္စည်းစာရင်းများကို အလွယ်တကူ အစုလိုက် ထည့်သွင်း/ထုတ်ယူနိုင်ခြင်း
+  - **Stock Audit Log:** စတော့အဝင်/အထွက်၊ ပျက်စီး/ပျောက်ဆုံးနှင့် စာရင်းညှိမှု မှတ်တမ်းအပြည့်အစုံ
+- **အဆိုင်းနှင့် ငွေစာရင်းကိုက် (Shifts)**
   - ဆိုင်အဖွင့်ငွေ (Opening Cash)၊ ရှိသင့်ငွေ (Expected Cash)၊ တကယ်ရှိငွေ (Actual Cash) နှင့် ငွေပို/ငွေလို (Over/Short) စာရင်းကိုက်ခြင်း
-- **ဖောက်သည်နှင့် အကြွေးစာရင်း (Customers & Credit - Pro)**
+- **ဖောက်သည်နှင့် အကြွေးစာရင်း (Customers & Credit)**
   - ဖောက်သည်စာရင်း၊ ကျန်ရှိအကြွေးပမာဏ ကြည့်ရှုခြင်းနှင့် အကြွေးပြန်ဆပ်မှု မှတ်တမ်းတင်ခြင်း
 - **အရောင်းမှတ်တမ်းနှင့် ပြေစာ (Sales & Printing)**
   - ပြေစာရှာဖွေခြင်း၊ Void / Full Refund ပြုလုပ်ခြင်း (စတော့နှင့် အကြွေး Auto ပြန်လည်ပြင်ဆင်ပေးသည်)
   - PDF Export၊ System Print နှင့် LAN Thermal Printer (80mm ESC/POS Port 9100) ဖြင့် မြန်မာစာမပျက် Print ထုတ်နိုင်ခြင်း
 - **အစီရင်ခံစာနှင့် ကုန်ကျစရိတ် (Reports & Expenses)**
-  - **Free:** ဒီနေ့အရောင်းချုပ် (Daily Summary) နှင့် Low-stock စာရင်း
-  - **Pro:** ရက်စွဲအလိုက် စစ်ထုတ်ခြင်း၊ **ကုန်ကျစရိတ် (Expenses)** ထည့်သွင်းခြင်း၊ **အသားတင်အမြတ် (Net Profit)** နှင့် ရောင်းအားအကောင်းဆုံး ပစ္စည်းစာရင်းများ
-- **လုံခြုံရေး၊ လိုင်စင်နှင့် Backup**
+  - ဒီနေ့အရောင်းချုပ် (Daily Summary)၊ Low-stock စာရင်းနှင့် ရက်စွဲအလိုက် စစ်ထုတ်ခြင်း
+  - **ကုန်ကျစရိတ် (Expenses)** ထည့်သွင်းခြင်း၊ **အသားတင်အမြတ် (Net Profit)** နှင့် ရောင်းအားအကောင်းဆုံး ပစ္စည်းစာရင်းများ
+- **လုံခြုံရေးနှင့် Backup**
   - Admin / Staff PIN Login စနစ် (PBKDF2-HMAC-SHA256 + Lockout ကာကွယ်မှု)
-  - **Free / 7-Day Free Pro Trial / Pro License** စနစ်
-  - SQLite WAL Mode နှင့် Database Backup / Restore (Pro)
+  - SQLite WAL Mode နှင့် Database Backup / Restore
   - In-App Update စစ်ဆေးဒေါင်းလုဒ်လုပ်နိုင်ခြင်း
   - မြန်မာ / English နှစ်ဘာသာနှင့် Light / Dark Theme စိတ်ကြိုက်ပြောင်းလဲနိုင်ခြင်း
 
@@ -57,18 +56,6 @@
 | **လက်ဖက်ရည် / စားသောက်ဆိုင်** *(Cafe / Tea Shop)* | `TrackStock` (Stock မလိုဘဲ ရောင်းနိုင်ခြင်း), `Modifiers` (`Hot/Iced`, `Size`, `Sweetness`), Hold Order (Table/Takeaway) | Coffee, Tea, Food |
 | **ဖက်ရှင် / အလှကုန်** *(Fashion / Cosmetics)* | `Brand`, `Size`, `Color`, `ExpiryDate` (အလှကုန်အတွက်) — Brand/Size/Color ဖြင့် ရှာဖွေနိုင်ခြင်း | Clothing, Shoes, Cosmetics |
 | **ဖုန်း / အီလက်ထရောနစ်** *(Mobile / Electronics)* | `Brand`, `WarrantyMonths`, `Serial / IMEI` (ပြေစာတွင် အာမခံကာလနှင့် Serial ပါ Print ထုတ်ပေးခြင်း) | Phones, Accessories, Spare parts |
-
-### Free နှင့် Pro နှိုင်းယှဉ်ချက်
-
-| လုပ်ဆောင်ချက် | Free | Pro (သို့ 7-Day Trial) |
-|---|---|---|
-| ကုန်ပစ္စည်းအရေအတွက် | 50 မျိုးအထိ | Unlimited |
-| ဝန်ထမ်းအကောင့် | Admin 1 ယောက် | Multi-staff |
-| CSV / XLSX Import & Export | 50 rows အထိ | Unlimited |
-| ငွေရှင်းစနစ် (POS) | Cash & Mobile Pay | + Split Payment, Customer Credit, Hold Orders |
-| အစီရင်ခံစာ (Reports) | ဒီနေ့စာရင်း | Date Ranges, Expenses & Net Profit, Top Selling |
-| စတော့မှတ်တမ်း (Audit) | — | Stock Movement Ledger & Adjustments |
-| Data & Shift Safety | Manual product export | Shift Closing, Customers/Debt, DB Backup & Restore |
 
 ---
 
@@ -94,27 +81,26 @@ Select your business type during initial setup (or change anytime in Settings) t
   - Category filters, instant search by Name / SKU / Barcode
   - USB keyboard-wedge barcode scanner (`F2` focus + Enter) on Windows & camera barcode scanner on Android
   - Stock-aware cart, order discounts, configurable tax basis points, integer minor-unit money math
-  - Payment methods: **Cash**, **Mobile Pay**, **Split Payment** (Pro), and **Customer Credit / Partial Payment** (Pro)
-  - **Hold / Park Orders** & resume anytime (Pro)
+  - Payment methods: **Cash**, **Mobile Pay**, **Split Payment**, and **Customer Credit / Partial Payment**
+  - **Hold / Park Orders** & resume anytime
   - Transactional checkout with atomic stock deduction and overselling protection
 - **Inventory & Bulk Tools**
   - Create/edit/soft-delete products, unique SKU/barcode checks, categories, product images, and low-stock thresholds
-  - **Bulk CSV / Excel (`.xlsx`) Import & Export** with preview validation and formula-injection escaping (up to 50 rows on Free; unlimited on Pro)
-  - **Stock Audit Log & Adjustments** (`restock`, `adjustment`, `damage`, `sale`, `void`, `refund`, `import`) (Pro)
-- **Shifts & Cash Drawer (Pro)**
+  - **Bulk CSV / Excel (`.xlsx`) Import & Export** with preview validation and formula-injection escaping
+  - **Stock Audit Log & Adjustments** (`restock`, `adjustment`, `damage`, `sale`, `void`, `refund`, `import`)
+- **Shifts & Cash Drawer**
   - Open/close cashier shifts with Opening Cash, live Expected Cash calculation, Actual Cash count, and Over/Short reconciliation
-- **Customers & Credit / Debt Ledger (Pro)**
+- **Customers & Credit / Debt Ledger**
   - Customer directory with outstanding credit balances, credit sales, and partial/full debt repayments
 - **Sales History & Receipts**
   - Searchable invoice history, receipt details, full void/refund with atomic stock & credit reversal
   - PDF export, system print dialog, and direct LAN ESC/POS 80mm thermal printing (port 9100) with Myanmar rasterized text support
 - **Reports & Expenses**
-  - **Free:** Daily revenue, order count, and low-stock summary (Today)
-  - **Pro:** Custom date ranges (`Today`, `Week`, `Month`, `All Time`, `Custom`), gross profit, **Operating Expenses** tracking, **Net Profit after Expenses**, payment breakdowns, and top-selling items
-- **Security, Staff & Licensing**
+  - Daily revenue, order count, and low-stock summary
+  - Custom date ranges (`Today`, `Week`, `Month`, `All Time`, `Custom`), gross profit, **Operating Expenses** tracking, **Net Profit after Expenses**, payment breakdowns, and top-selling items
+- **Security, Staff & Backup**
   - Admin & Staff PIN authentication (PBKDF2-HMAC-SHA256 with random 128-bit salt and persistent brute-force lockout)
-  - **Free / 7-Day Pro Trial / Pro** tier enforcement with clock-rollback protection
-  - Safe SQLite WAL mode + `VACUUM INTO` backup & integrity-checked restore (Pro)
+  - Safe SQLite WAL mode + `VACUUM INTO` backup & integrity-checked restore
   - Verified in-app updates via GitHub Releases (`version.json` + SHA-256 verification)
   - Full **Myanmar (မြန်မာ)** and **English** localization + Light & Dark themes
 
@@ -153,7 +139,7 @@ lib/
   l10n/                              # EN/MY ARB files & generated localizations
   core/
     database/                        # Drift SQLite schema v4 (WAL mode) & migrations
-    licensing/                       # Free / 7-Day Trial / Pro license service & state
+    licensing/                       # License service & state
     providers/                       # Riverpod providers & streams
     printing/                        # Myanmar raster, PDF & LAN ESC/POS printing
     responsive/                      # Mobile / Tablet / Desktop breakpoints
