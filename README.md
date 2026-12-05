@@ -57,6 +57,11 @@
 | **ဖက်ရှင် / အလှကုန်** *(Fashion / Cosmetics)* | `Brand`, `Size`, `Color`, `ExpiryDate` (အလှကုန်အတွက်) — Brand/Size/Color ဖြင့် ရှာဖွေနိုင်ခြင်း | Clothing, Shoes, Cosmetics |
 | **ဖုန်း / အီလက်ထရောနစ်** *(Mobile / Electronics)* | `Brand`, `WarrantyMonths`, `Serial / IMEI` (ပြေစာတွင် အာမခံကာလနှင့် Serial ပါ Print ထုတ်ပေးခြင်း) | Phones, Accessories, Spare parts |
 
+### စတင်အသုံးပြုပုံ (Offline-First Activation)
+
+- Feature များအားလုံးကို ကန့်သတ်ချက်မရှိ အပြည့်အဝ အသုံးပြုနိုင်ပါသည်။
+- ပထမဆုံးအကြိမ် စတင်အသုံးပြုချိန်တွင်သာ License Code ဖြင့် Activate ပြုလုပ်ရန် လိုအပ်ပြီး၊ တစ်ကြိမ် Activate ဖြစ်ပြီးပါက Local Database တွင် သိမ်းဆည်းထားသည့်အတွက် **အင်တာနက်မလိုဘဲ (Offline)** ဆက်လက်အသုံးပြုနိုင်ပါသည်။
+
 ---
 
 ## English Overview
@@ -105,6 +110,10 @@ Select your business type during initial setup (or change anytime in Settings) t
   - Full **Myanmar (မြန်မာ)** and **English** localization + Light & Dark themes
 
 ---
+
+## Activation for the initial release
+
+All features are available without subscription tiers or capacity paywalls. One-time activation is separate from the local staff PIN login; activated installations start offline without an API request.
 
 ## Run & Build
 
