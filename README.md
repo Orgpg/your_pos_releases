@@ -66,6 +66,70 @@
 - **အဆင့် (၃):** ပထမဆုံးအကြိမ် App ဖွင့်ချိန်တွင် License Code ဖြင့် Activate ပြုလုပ်ပါ (ဤအဆင့်တွင်သာ အင်တာနက်လိုအပ်ပါသည်)။ တစ်ကြိမ် Activate ဖြစ်ပြီးပါက Local Database တွင် သိမ်းဆည်းထားသည့်အတွက် **အင်တာနက်မလိုဘဲ (Offline)** ဆက်လက်အသုံးပြုနိုင်ပါသည်။
 - စက်အသစ်ပြောင်းလဲအသုံးပြုလိုပါက Website Dashboard မှတစ်ဆင့် Device Unlink ပြုလုပ်နိုင်ပါသည်။
 
+
+### တပ်ဆင်အသုံးပြုပုံ အဆင့်ဆင့် / Step-by-Step Guide
+
+#### ၁။ Windows Installer ထည့်သွင်းခြင်း (Installation)
+
+1. **Windows SmartScreen သတိပေးချက် (Step 1: Windows SmartScreen Warning)**
+   `YourPOS-Setup-Windows.exe` ကို ဖွင့်ချိန်တွင် Windows SmartScreen ပေါ်လာပါက **More info** ကို နှိပ်ပြီး **Run anyway** ကို ရွေးချယ်၍ ဆက်လက်လုပ်ဆောင်ပါ။
+
+   ![Step 1: Windows SmartScreen Warning](images/01_smartscreen_warning.jpg)
+
+2. **ထည့်သွင်းမည့် Folder ရွေးချယ်ခြင်း (Step 2: Setup Destination Location)**
+   Setup Wizard (v1.4.0) ပေါ်လာပါက YourPOS ထည့်သွင်းမည့် နေရာ (Destination Location) ကို စစ်ဆေးပြီး **Next** ကို နှိပ်ပါ။
+
+   ![Step 2: Setup Wizard Destination Location](images/02_setup_destination.jpg)
+
+3. **ထည့်သွင်းမှု ပြီးဆုံးခြင်း (Step 3: Setup Complete)**
+   ထည့်သွင်းမှု ပြီးဆုံးပါက **Finish** ကို နှိပ်၍ YourPOS ကို စတင်ဖွင့်လှစ်နိုင်ပါပြီ။
+
+   ![Step 3: Completing the YourPOS Setup Wizard](images/03_setup_complete.jpg)
+
+#### ၂။ ဆိုင်နှင့် Admin အကောင့် စတင်သတ်မှတ်ခြင်း (Initial Setup)
+
+4. **Admin နှင့် ဆိုင်အချက်အလက် ထည့်သွင်းခြင်း (Step 4: Initial Admin & Shop Setup)**
+   ပထမဆုံးအကြိမ် ဖွင့်ချိန်တွင် ဆိုင်အမည် (Shop Name)၊ Admin အမည် (Admin Name)၊ PIN နံပါတ်၊ ဆိုင်အမျိုးအစား (Shop Type) နှင့် စမ်းသပ်ရန် Sample Data ထည့်သွင်းလိုပါက Checkbox ကို ရွေးချယ်၍ စတင်နိုင်ပါသည်။
+
+   ![Step 4: Initial Admin & Shop Setup](images/04_initial_admin_setup.png)
+
+#### ၃။ အဓိက အသုံးပြုပုံ မျက်နှာပြင်များ (Core Screens & Features)
+
+5. **အရောင်းကောင်တာ (Step 5: POS Counter / အရောင်းကောင်တာ)**
+   ကုန်ပစ္စည်းများကို Category အလိုက် ရွေးချယ်ခြင်း၊ ရှာဖွေခြင်း၊ Cart ထဲထည့်၍ ငွေရှင်းခြင်း (Checkout) တို့ကို လျင်မြန်စွာ ပြုလုပ်နိုင်ပါသည်။
+
+   ![Step 5: POS Counter](images/05_pos_counter.jpg)
+
+6. **ကုန်ပစ္စည်းနှင့် စတော့စီမံခန့်ခွဲမှု (Step 6: Products & Inventory / ကုန်ပစ္စည်းများ)**
+   ကုန်ပစ္စည်းရှာဖွေခြင်း၊ Stock အခြေအနေအလိုက် စစ်ထုတ်ခြင်း (Filter)၊ ပစ္စည်းအသစ်ထည့်ခြင်း (Add Product) နှင့် ပြင်ဆင်/ဖျက်ခြင်း (Edit/Delete) တို့ကို စီမံနိုင်ပါသည်။
+
+   ![Step 6: Products & Inventory](images/06_products_inventory.jpg)
+
+7. **အရောင်းမှတ်တမ်းနှင့် ပြေစာထုတ်ခြင်း (Step 7: Sales History / အရောင်းမှတ်တမ်း)**
+   ပြေစာနံပါတ် (Invoice) ဖြင့် ရှာဖွေခြင်း၊ ရက်စွဲအလိုက် စစ်ထုတ်ခြင်း၊ Receipt Preview ကြည့်ရှုခြင်းနှင့် Print / PDF / LAN Thermal Printer ဖြင့် ထုတ်ယူခြင်းတို့ ပြုလုပ်နိုင်ပါသည်။
+
+   ![Step 7: Sales History & Receipt Preview](images/07_sales_history.jpg)
+
+8. **အဆိုင်းနှင့် ငွေစာရင်းကိုက်ခြင်း (Step 8: Shifts & Cash Register / အဆိုင်းနှင့် ငွေစာရင်း)**
+   ဆိုင်အဖွင့်ငွေ (Opening Cash)၊ စနစ်မှ တွက်ချက်ပေးသော ရှိသင့်ငွေ (Expected Cash)၊ တကယ်ရှိငွေ (Actual Cash) တို့ကို စစ်ဆေးပြီး အဆိုင်းပိတ်ခြင်း (Close Shift) ပြုလုပ်နိုင်ပါသည်။
+
+   ![Step 8: Shifts & Cash Register](images/08_shifts_cash_register.jpg)
+
+9. **ဖောက်သည်နှင့် အကြွေးစာရင်း (Step 9: Customers & Credit / ဖောက်သည်နှင့် အကြွေးစာရင်း)**
+   ဖောက်သည်စာရင်းများ ကြည့်ရှုခြင်း၊ ဖောက်သည်အသစ်ထည့်သွင်းခြင်းနှင့် အကြွေးစာရင်းများကို စီမံခန့်ခွဲနိုင်ပါသည်။
+
+   ![Step 9: Customers & Credit](images/09_customers_credit.jpg)
+
+10. **အစီရင်ခံစာများ (Step 10: Reports / အစီရင်ခံစာ)**
+    စုစုပေါင်း ရောင်းရငွေ (Revenue)၊ အမြတ်ငွေ (Profit)၊ အော်ဒါအရေအတွက် (Orders)၊ စတော့နည်းပစ္စည်းများ (Low Stock)၊ ကုန်ကျစရိတ် (Expenses) နှင့် ငွေပေးချေမှုနည်းလမ်းများ (Payment Methods) ကို ကြည့်ရှုနိုင်ပါသည်။
+
+    ![Step 10: Reports & Analytics](images/10_reports.jpg)
+
+11. **ပရိုဖိုင်နှင့် ဆိုင်ဆက်တင်များ (Step 11: Profile & Settings / ပရိုဖိုင်)**
+    အကောင့်အချက်အလက်၊ PIN ပြောင်းလဲခြင်း၊ ဆိုင်အချက်အလက် ပြင်ဆင်ခြင်းနှင့် ဝန်ထမ်း/အသုံးပြုသူ စီမံခန့်ခွဲခြင်း (Staff & User Management) တို့ကို ပြုလုပ်နိုင်ပါသည်။
+
+    ![Step 11: Profile & Shop Settings](images/11_profile_shop_settings.jpg)
+
 ---
 
 ## English Overview
