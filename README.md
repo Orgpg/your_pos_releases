@@ -26,17 +26,24 @@
   - **Split Payment:** ငွေသား + Mobile Pay ခွဲရှင်းနိုင်ခြင်း
   - **Hold / Park Order:** အော်ဒါခဏသိမ်းထားပြီး နောက်မှ ပြန်ယူရှင်းနိုင်ခြင်း
   - **Customer Credit:** ဖောက်သည်အကြွေး / တစ်စိတ်တစ်ပိုင်းပေးစနစ်ဖြင့် ရောင်းချနိုင်ခြင်း
+  - **ဆိုင်ပိတ်ထားချိန် အရောင်းပိတ်စနစ် (Shop-Closed Sale Lock):** ဆိုင်ပိတ်ထားချိန်တွင် ဈေးခြင်းထဲ ပစ္စည်းထည့်ခြင်း၊ Barcode Scan ဖတ်ခြင်းနှင့် ငွေရှင်းခြင်းတို့ကို အလိုအလျောက် တားဆီးပေးခြင်း
 - **ကုန်ပစ္စည်းနှင့် စတော့စီမံခန့်ခွဲမှု (Inventory)**
   - ကုန်ပစ္စည်းအသစ်ထည့်/ပြင်/ဖျက်ခြင်း၊ ဓာတ်ပုံထည့်ခြင်း၊ Low-stock သတိပေးချက် သတ်မှတ်ခြင်း
   - **Excel (`.xlsx`) / CSV Import & Export:** ကုန်ပစ္စည်းစာရင်းများကို အလွယ်တကူ အစုလိုက် ထည့်သွင်း/ထုတ်ယူနိုင်ခြင်း
   - **Stock Audit Log:** စတော့အဝင်/အထွက်၊ ပျက်စီး/ပျောက်ဆုံးနှင့် စာရင်းညှိမှု မှတ်တမ်းအပြည့်အစုံ
 - **အဆိုင်းနှင့် ငွေစာရင်းကိုက် (Shifts)**
   - ဆိုင်အဖွင့်ငွေ (Opening Cash)၊ ရှိသင့်ငွေ (Expected Cash)၊ တကယ်ရှိငွေ (Actual Cash) နှင့် ငွေပို/ငွေလို (Over/Short) စာရင်းကိုက်ခြင်း
+- **ဆိုင်ဖွင့် / ဆိုင်ပိတ် နေ့စဉ်စာရင်းချုပ် (Daily Open / Close Shop & History Detail)**
+  - ဆိုင်ဖွင့်ချိန် စတော့မှတ်တမ်း (Opening Stock Snapshot — စုစုပေါင်းအရေအတွက်၊ အရင်း/ရောင်းဈေးတန်ဖိုး၊ Low-stock နှင့် သက်တမ်းကုန်ခါနီး သတိပေးချက်များ)
+  - ဆိုင်ပိတ်ချိန် နေ့စဉ်အစီရင်ခံစာ (End-of-Day Z-Report — စုစုပေါင်း/အသားတင်အရောင်း၊ ပြန်အမ်းငွေ၊ ကုန်ကျစရိတ်၊ အသားတင်အမြတ်၊ ငွေပေးချေမှုခွဲခြမ်းစိတ်ဖြာမှုနှင့် Live Over/Short စာရင်း)
+  - နေ့စဉ်မှတ်တမ်း (Daily History) ကို နှိပ်၍ ရောင်းချခဲ့သော ပစ္စည်းများနှင့် ပြေစာတစ်ခုချင်းစီကို အသေးစိတ် ကြည့်ရှုနိုင်ခြင်း
 - **ဖောက်သည်နှင့် အကြွေးစာရင်း (Customers & Credit)**
   - ဖောက်သည်စာရင်း၊ ကျန်ရှိအကြွေးပမာဏ ကြည့်ရှုခြင်းနှင့် အကြွေးပြန်ဆပ်မှု မှတ်တမ်းတင်ခြင်း
 - **အရောင်းမှတ်တမ်းနှင့် ပြေစာ (Sales & Printing)**
   - ပြေစာရှာဖွေခြင်း၊ Void / Full Refund ပြုလုပ်ခြင်း (စတော့နှင့် အကြွေး Auto ပြန်လည်ပြင်ဆင်ပေးသည်)
+  - **ပစ္စည်းတစ်ခုချင်း ပြန်အမ်း/လဲလှယ်ခြင်း (Partial Return & Exchange):** ပစ္စည်းတစ်ခုချင်းစီ ပြန်အမ်းခြင်းနှင့် အခြားပစ္စည်းဖြင့် လဲလှယ်ခြင်း (ဈေးနှုန်းကွာဟချက် Auto တွက်ချက်ခြင်း၊ စတော့ပြန်ဖြည့်ခြင်းနှင့် အသားတင်အရောင်း/အမြတ်/အဆိုင်းငွေစာရင်း ချိန်ညှိခြင်း)
   - PDF Export၊ System Print နှင့် LAN Thermal Printer (80mm ESC/POS Port 9100) ဖြင့် မြန်မာစာမပျက် Print ထုတ်နိုင်ခြင်း
+  - **Bluetooth Thermal Printer & 58mm / 80mm Paper Support (Android):** Android တွင် တွဲချိတ်ထားသော Bluetooth Thermal Printer များဖြင့် မြန်မာစာမပျက် တိုက်ရိုက် Print ထုတ်နိုင်ခြင်းနှင့် LAN / Bluetooth Printer နှစ်မျိုးလုံးအတွက် 58mm / 80mm စာရွက်အရွယ်အစား ရွေးချယ်နိုင်ခြင်း
 - **အစီရင်ခံစာနှင့် ကုန်ကျစရိတ် (Reports & Expenses)**
   - ဒီနေ့အရောင်းချုပ် (Daily Summary)၊ Low-stock စာရင်းနှင့် ရက်စွဲအလိုက် စစ်ထုတ်ခြင်း
   - **ကုန်ကျစရိတ် (Expenses)** ထည့်သွင်းခြင်း၊ **အသားတင်အမြတ် (Net Profit)** နှင့် ရောင်းအားအကောင်းဆုံး ပစ္စည်းစာရင်းများ
@@ -157,17 +164,24 @@ Select your business type during initial setup (or change anytime in Settings) t
   - Payment methods: **Cash**, **Mobile Pay**, **Split Payment**, and **Customer Credit / Partial Payment**
   - **Hold / Park Orders** & resume anytime
   - Transactional checkout with atomic stock deduction and overselling protection
+  - **Shop-Closed Sale Lock:** Prevents adding items, barcode scanning, or checking out while the shop is closed
 - **Inventory & Bulk Tools**
   - Create/edit/soft-delete products, unique SKU/barcode checks, categories, product images, and low-stock thresholds
   - **Bulk CSV / Excel (`.xlsx`) Import & Export** with preview validation and formula-injection escaping
   - **Stock Audit Log & Adjustments** (`restock`, `adjustment`, `damage`, `sale`, `void`, `refund`, `import`)
 - **Shifts & Cash Drawer**
   - Open/close cashier shifts with Opening Cash, live Expected Cash calculation, Actual Cash count, and Over/Short reconciliation
+- **Daily Open / Close Shop & History Detail**
+  - Opening stock snapshot (total units, cost/retail value, low-stock & near-expiry alerts)
+  - End-of-Day Z-Report (gross/net sales, returns, expenses, net profit, payment breakdown, live Over/Short preview)
+  - Clickable daily history showing sold items and individual receipts
 - **Customers & Credit / Debt Ledger**
   - Customer directory with outstanding credit balances, credit sales, and partial/full debt repayments
 - **Sales History & Receipts**
   - Searchable invoice history, receipt details, full void/refund with atomic stock & credit reversal
+  - **Partial Return & Exchange:** Item-level partial returns and product exchanges with automatic price-difference calculation, stock restoration, and net sales/profit & shift cash reconciliation
   - PDF export, system print dialog, and direct LAN ESC/POS 80mm thermal printing (port 9100) with Myanmar rasterized text support
+  - **Bluetooth Thermal Printer & 58mm / 80mm Paper Support (Android):** Print directly to paired Bluetooth thermal printers on Android with Myanmar rasterized text, plus selectable 58mm and 80mm paper widths for both LAN and Bluetooth printers
 - **Reports & Expenses**
   - Daily revenue, order count, and low-stock summary
   - Custom date ranges (`Today`, `Week`, `Month`, `All Time`, `Custom`), gross profit, **Operating Expenses** tracking, **Net Profit after Expenses**, payment breakdowns, and top-selling items
